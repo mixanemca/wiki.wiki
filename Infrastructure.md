@@ -17,5 +17,6 @@
 ## Services
 | Name | Host | URL |
 |:----:|:----:|:---:|
-| Prometheus | pi04.mixanemca.ru | http://10.10.10.14:9090 |
-| Grafana | pi04.mixanemca.ru | http://10.10.10.14 |
+| Prometheus | pi04.mixanemca.ru | http://prometheus.mixanemca.ru |
+| Grafana | pi04.mixanemca.ru | http://grafana.mixanemca.ru |
+| Apt repo | pi04.mixanemca.ru | http://apt.mixanemca.ru |
