@@ -1,15 +1,21 @@
-## Инструменты на изучение
+# Инструменты на изучение
 
-### IAC
+## IAC
 
 * pulumi https://www.pulumi.com/
 
-### CICD
+## CICD
 
 * drone https://drone.io/
 
-### K8s clusters
+## K8s 
+
+### Clusters
 
 * K3s https://k3s.io/
 * K1s https://github.com/maniaque/k1s
+
+### Utils
+
+* K9s https://github.com/derailed/k9s
 
