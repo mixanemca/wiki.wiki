@@ -6,10 +6,16 @@
 ***
 
 ## Hosts
-| hostname | WireGuard | Tinc |
+| Hostname | WireGuard | Tinc |
 |:--------:|:---------:|:----:|
 | mixanemca.ru | 172.24.0.1 | 10.10.10.1 |
 | pi01.mixanemca.ru | | 10.10.10.11 |
 | pi02.mixanemca.ru | | 10.10.10.12 |
 | pi03.mixanemca.ru | | 10.10.10.13 |
 | pi04.mixanemca.ru | | 10.10.10.14 |
+
+## Services
+| Name | Host | URL |
+|:----:|:----:|:---:|
+| Prometheus | pi04.mixanemca.ru | http://10.10.10.14:9090 |
+| Grafana | pi04.mixanemca.ru | http://10.10.10.14 |
