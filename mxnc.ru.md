@@ -8,6 +8,7 @@
 * PostgreSQL
 
 Для статистики лучше сразу заложить Prometheus endpoint в mxnc, Loki для логов, Grafana.
+Собирать бинарники лучше через Github Actions. Ansible для всего остального.
 
 ## mxnc
 - [ ] создание короткий ссылки с сохранением в базе
