@@ -27,3 +27,8 @@
   - [ ] rabbitmq
 - [ ] Заворачивание в Docker
 - [ ] Метрики для Prometheus мониторинга
+- [ ] Конфигурирование приложения
+- [ ] 12 factors
+- [ ] CI
+  - [ ] GitHub Action
+  - [ ] CircleCI
