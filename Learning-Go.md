@@ -37,3 +37,6 @@
 - [ ] CI
   - [ ] `GitHub Action`
   - [ ] `CircleCI`
+- [ ] Graceful Shutdown
+- [ ] GoReleaser
+- [ ] Linters
