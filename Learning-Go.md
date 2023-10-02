@@ -41,3 +41,5 @@
 - [ ] Graceful Shutdown
 - [ ] GoReleaser
 - [ ] Linters
+- [ ] Workers
+- [ ] Cache
