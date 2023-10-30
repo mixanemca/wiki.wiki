@@ -24,6 +24,7 @@
   - [ ] `PostgreSQL`
   - [ ] `MySQL`
   - [ ] `MongoDB`
+  - [ ] `FerretDB`
 - [ ] `Redis` и другие in-memory
 - [ ] `OpenAPI` и автоматическая документация
 - [ ] `gRPC`
@@ -33,14 +34,14 @@
 - [ ] Заворачивание в `Docker`
 - [ ] Метрики для `Prometheus` мониторинга
 - [ ] Конфигурирование приложения
-  - [ ] `Viper`
+  - [x] `Viper`
   - [ ] Re-read config by `SIGHUP`
 - [ ] 12 factors
 - [ ] CI
   - [ ] `GitHub Action`
   - [ ] `CircleCI`
-- [ ] Graceful Shutdown
+- [x] Graceful Shutdown
 - [ ] GoReleaser
-- [ ] Linters
+- [x] Linters
 - [ ] Workers
 - [ ] Cache
